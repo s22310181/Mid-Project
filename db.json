@@ -1,0 +1,34 @@
+{
+  "data": {
+    "profile": {
+      "nama": "Carolina Jiliani Tintingon",
+      "foto": "/foto.jpg",
+      "about": "Saya adalah mahasiswa informatika. Saya pernah bersekolah di SD Katolik, SMP Airmadidi, SMA Unklab. Saat ini saya berkuliah di Universitas Klabat dan mengikuti berbagai kegiatan organisasi.",
+      "contact": {
+        "email": "tintingoncarolina@gmail.com",
+        "wa": "089636658897"
+      }
+    },
+
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TailwindCSS"
+    ],
+
+     "projects": [
+      {
+        "id": 1,
+        "nama": "Portfolio Website",
+        "deskripsi": "Website portofolio pribadi menggunakan React, Vite, Tailwind, dan JSON Server."
+      },
+      {
+        "id": 2,
+        "nama": "UI Design",
+        "deskripsi": "Membuat desain antarmuka aplikasi mobile sederhana menggunakan Figma."
+      }
+    ]
+  }
+}
